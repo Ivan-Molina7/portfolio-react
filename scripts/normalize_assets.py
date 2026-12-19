@@ -72,7 +72,7 @@ LOGOS = {  # clave -> (archivo, caja max w, caja max h)
     'culpadel': ('CulPadel.png', 300, 150), 'worldgym': ('WorldGym.png', 300, 150),
     # cuarto valor 'gray': el original viene a color y se pasa a gris (luminancia, conserva la transparencia)
     'ft': ('facuTrainer.png', 170, 170, 'gray'),
-    'ms': ('Megastrong.png', 170, 170, 'gray'),  # MegaStrong: emblema blanco con arco rojo, a color en el original
+    'ug': ('Urugym.png', 170, 170, 'gray'),  # URUGYM: ícono "UG" con la U roja y la G blanca, a color en el original
 }
 ABOUT = {'iti': 'iti.png', 'bios': 'bios.png', 'ort': 'ort.png', 'udemy': 'Udemy.webp'}
 SHOTS = {  # clave -> (carpeta en proyectos/, nombres sin extension en orden; Home primero)
@@ -80,9 +80,8 @@ SHOTS = {  # clave -> (carpeta en proyectos/, nombres sin extension en orden; Ho
     'havanna': ('Havanna', ['Home', '2', '3']), 'culpadel': ('culPadel', ['Home', '2', '3']),
     'sandbox': ('Sandbox', ['Home', '2', 'e']), 'worldgym': ('worldGym', ['Home', '2']),
     'ft': ('FacuTrainer', ['Home', '2', '3']),
-    # MegaStrong: primero las 3 de celular (rutina del cliente, ejercicio con video, mapa) y después las 3 del panel
-    # (ejercicios, ubicaciones, métricas de un usuario). Los archivos originales se llaman 1..6 sin ese orden.
-    'ms': ('MegaStrong', ['4', '5', '6', '1', '2', '3']),
+    # URUGYM: 4 de celular (ingreso, rutina, ejercicio con video, mapa) y 3 del panel (ubicaciones, usuarios, rutinas), en ese orden.
+    'ug': ('Urugym', ['celular-1', 'celular-2', 'celular-3', 'celular-4', '1', '2', '3']),
 }  # sin carpeta de capturas: tuy, wu (usan imágenes externas)
 SOCIAL = ['github', 'behance', 'linkedin']
 

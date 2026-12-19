@@ -128,7 +128,7 @@
           "transportes_descripcion": "Sitio web institucional desarrollado para Transportes UY, empresa de alquiler de volquetas, grúas y contenedores en Uruguay. El proyecto abarcó desde el diseño UX/UI hasta la programación completa, con foco en generar confianza, captar clientes y posicionar la marca digitalmente. Hoy el sitio aparece entre los primeros resultados en búsquedas relacionadas al rubro en Montevideo, junto a competidores con un posicionamiento ya establecido.",
           "wakeup_descripcion": "Wake Up es una aplicación web de seguimiento personal desarrollada de forma independiente, desde el diseño hasta el deploy. Permite registrar hábitos, emociones y calificaciones diarias para descubrir patrones reales sobre la propia vida. El proyecto nació como práctica técnica y terminó siendo una herramienta real con usuarios registrados.",
     "facutrainer_descripcion": "Plataforma web para un entrenador personal que reemplaza los PDFs y las capturas de pantalla por una app donde cada cliente ve su rutina desde el celular. Facu gestiona ejercicios, rutinas, clientes y métricas personalizadas desde un panel de administración, y cada cliente entra con su cuenta de Google y ve solo lo suyo: días, ejercicios, series, repeticiones, peso y video explicativo. Incluye una landing pública con SEO y analítica.",
-    "megastrong_descripcion": "App de gestión multisede para gimnasios, en desarrollo, pensada para reemplazar las rutinas en papel y para funcionar con cualquier cantidad de sedes. El instructor arma rutinas y carga series, repeticiones, peso y descanso por cliente; el cliente la ve en el celular, con la ubicación exacta de cada máquina en su sede. Incluye un panel de administración con roles de admin, instructor y cliente.",
+    "urugym_descripcion": "URUGYM es una app web de gestión de rutinas para gimnasios, pensada para reemplazar la rutina en papel. El instructor arma rutinas y carga series, repeticiones, peso y descanso por cliente. El cliente las ve en el celular (instalable como app), con el video de cada ejercicio y la ubicación de la máquina en el plano del gimnasio. Tiene un panel de administración con roles de admin, instructor y cliente, y funciona en dos modos: multisede (varias sedes) o sede única (una sola sede, sin ningún concepto de \"sede\" en pantalla).",
     "enDesarrollo": "En desarrollo"
 
           
@@ -175,9 +175,9 @@
     "facutrainer_item2Texto": "Darle a cada cliente acceso simple y seguro a su rutina personalizada, con login de Google y datos protegidos a nivel de base de datos.",
     "facutrainer_item3Texto": "Construir una base técnica escalable, con un modelo de datos relacional normalizado, para sumar funcionalidades sin rehacer lo existente.",
 
-    "megastrong_item1Texto": "Reemplazar la rutina en papel por una experiencia digital pensada para usarse de pie, en el salón, con una mano.",
-    "megastrong_item2Texto": "Dar al instructor un panel para armar rutinas, cargar métricas y gestionar usuarios de cualquier cantidad de sedes.",
-    "megastrong_item3Texto": "Conectar cada ejercicio con su ubicación física real (máquina y sector) para que el cliente no tenga que preguntar dónde queda algo."
+    "urugym_item1Texto": "Reemplazar la rutina en papel por una experiencia digital mobile-first que el cliente usa en el salón, con un carrusel por día, video de cada ejercicio y la app instalable.",
+    "urugym_item2Texto": "Dar al instructor y al admin un panel para armar rutinas, cargar métricas por cliente y gestionar usuarios, ejercicios y ubicaciones, con permisos por rol.",
+    "urugym_item3Texto": "Conectar cada ejercicio con su ubicación física real (sector y piso, con planos SVG) y poder desplegar el mismo producto para un gimnasio de una sola sede o para uno con varias."
 
   },
 
@@ -259,12 +259,12 @@
 "facutrainer_pregunta3": "¿Qué rol tuve?",
 "facutrainer_respuesta3": "Fui el único desarrollador: relevamiento, presupuesto, diseño de la base de datos, frontend, autenticación y seguridad, deploy, SEO y analítica. También cerré la implementación con el cliente y preparé el testeo en producción.",
 
-"megastrong_pregunta1": "¿Qué rol tuviste vos?",
-"megastrong_respuesta1": "Desarrollo full-stack: modelo de datos, autenticación y permisos por rol, lógica de negocio del lado del servidor, y la interfaz final sobre un sistema de diseño.",
-"megastrong_pregunta2": "¿Qué desafíos técnicos tuvo?",
-"megastrong_respuesta2": "Las rutinas se comparten entre varios clientes, así que las métricas (series, peso, descanso) debían guardarse por combinación de cliente y ejercicio dentro de una rutina, no por cliente ni por ejercicio solos. También hubo que resolver seguridad a nivel de fila con Supabase (RLS) para que cada instructor solo vea su sede, y un patrón propio de manejo de errores para que los mensajes lleguen en español también en producción.",
-"megastrong_pregunta3": "¿Cómo fue el proceso?",
-"megastrong_respuesta3": "Se armó en etapas: primero toda la lógica de negocio (roles, rutinas, métricas, ubicaciones) probada a fondo, y después el diseño visual se aplicó en etapas separadas sobre esa base ya funcionando, pantalla por pantalla."
+"urugym_pregunta1": "¿Qué es eso de multisede y sede única?",
+"urugym_respuesta1": "Es el mismo código con dos modos. En multisede, cada usuario, rutina y ubicación pertenece a una sede, y cada instructor ve solo la suya (el admin ve todas). En sede única la interfaz deja de mostrar el concepto de sede en todos los roles: no hay selectores, filtros, columnas ni textos de sede. Ese modo se pensó para entregar la app a un gimnasio de una sola sede sin cambiar el producto.",
+"urugym_pregunta2": "¿Qué desafíos técnicos tuvo?",
+"urugym_respuesta2": "Las rutinas se comparten entre varios clientes, así que las métricas (series, repeticiones, peso, descanso) se guardan por combinación de cliente y ejercicio dentro de un día, no por cliente ni por ejercicio solos. En seguridad, la RLS de Supabase es la autoridad final de permisos, con aislamiento por sede, y la sede siempre se determina del lado del servidor: la interfaz nunca decide qué está permitido. Armé también un patrón propio de errores: las server actions devuelven un resultado en vez de lanzar excepciones, porque Next oculta los mensajes de error en producción, y así los mensajes llegan en español. Y hubo que soportar multisede y sede única con una sola base de código sin romper el comportamiento existente.",
+"urugym_pregunta3": "¿Cómo fue el proceso y qué arquitectura usa?",
+"urugym_respuesta3": "Se trabajó por etapas: primero la lógica de negocio (roles, rutinas, métricas, ubicaciones) y después el diseño visual, aplicado pantalla por pantalla sobre esa base ya funcionando, con un sistema de diseño propio basado en tokens. Los cambios de más peso, como el modo sede única, siguieron una metodología de especificación, plan, tareas y validación. Arquitectura: Next.js con App Router, Server Actions para escribir, TanStack Query para leer y mutar, Zustand solo para estado de interfaz, y Supabase para base de datos, autenticación y RLS. Las rutas se dividen por rol: panel para admin e instructor, y rutina para el cliente."
 
   }
 }

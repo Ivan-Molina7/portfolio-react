@@ -75,7 +75,7 @@ export const ProjectsGallery = () => {
       <div id="gal-grid" role="tabpanel" className={`gal__grid${again ? " again" : ""}${out ? " out" : ""}`}>
         {list.map((p, i) => {
           const logo = logoOf(p.id);
-          // TODO: Facu Trainer y MegaStrong no tienen logo todavía: se muestran las iniciales.
+          // TODO: Facu Trainer y URUGYM no tienen logo todavía: se muestran las iniciales.
           const tag = p.featured ? texts.proyecto.destacado : p.enDesarrollo ? texts.proyecto.enDesarrollo : null;
           return (
             <Link

@@ -57,7 +57,7 @@ import l_havanna from '../assets/img/_norm/logos/havanna.webp'
 import l_culpadel from '../assets/img/_norm/logos/culpadel.webp'
 import l_worldgym from '../assets/img/_norm/logos/worldgym.webp'
 import l_ft from '../assets/img/_norm/logos/ft.webp'
-import l_ms from '../assets/img/_norm/logos/ms.webp'
+import l_ug from '../assets/img/_norm/logos/ug.webp'
 import a_iti from '../assets/img/_norm/about/iti.webp'
 import a_bios from '../assets/img/_norm/about/bios.webp'
 import a_ort from '../assets/img/_norm/about/ort.webp'
@@ -82,12 +82,13 @@ import s_worldgym2 from '../assets/img/_norm/shots/worldgym-2.webp'
 import s_ft1 from '../assets/img/_norm/shots/ft-1.webp'
 import s_ft2 from '../assets/img/_norm/shots/ft-2.webp'
 import s_ft3 from '../assets/img/_norm/shots/ft-3.webp'
-import s_ms1 from '../assets/img/_norm/shots/ms-1.webp'
-import s_ms2 from '../assets/img/_norm/shots/ms-2.webp'
-import s_ms3 from '../assets/img/_norm/shots/ms-3.webp'
-import s_ms4 from '../assets/img/_norm/shots/ms-4.webp'
-import s_ms5 from '../assets/img/_norm/shots/ms-5.webp'
-import s_ms6 from '../assets/img/_norm/shots/ms-6.webp'
+import s_ug1 from '../assets/img/_norm/shots/ug-1.webp'
+import s_ug2 from '../assets/img/_norm/shots/ug-2.webp'
+import s_ug3 from '../assets/img/_norm/shots/ug-3.webp'
+import s_ug4 from '../assets/img/_norm/shots/ug-4.webp'
+import s_ug5 from '../assets/img/_norm/shots/ug-5.webp'
+import s_ug6 from '../assets/img/_norm/shots/ug-6.webp'
+import s_ug7 from '../assets/img/_norm/shots/ug-7.webp'
 import so_github from '../assets/img/_norm/social/github.webp'
 import so_behance from '../assets/img/_norm/social/behance.webp'
 import so_linkedin from '../assets/img/_norm/social/linkedin.webp'
@@ -132,7 +133,7 @@ export const LOGOS = {
   culpadel: l_culpadel,
   worldgym: l_worldgym,
   ft: l_ft,
-  ms: l_ms,
+  ug: l_ug,
 }
 
 export const ABOUT = {
@@ -150,7 +151,7 @@ export const SHOTS = {
   sandbox: [s_sandbox1, s_sandbox2, s_sandbox3],
   worldgym: [s_worldgym1, s_worldgym2],
   ft: [s_ft1, s_ft2, s_ft3],
-  ms: [s_ms1, s_ms2, s_ms3, s_ms4, s_ms5, s_ms6],
+  ug: [s_ug1, s_ug2, s_ug3, s_ug4, s_ug5, s_ug6, s_ug7],
   // Externas (Cloudinary): no pasan por normalize_assets.py
   wu: [
     'https://res.cloudinary.com/dh0zbhnqq/image/upload/v1777256814/Screenshot_559_mkcgth.png',

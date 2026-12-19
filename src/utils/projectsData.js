@@ -390,10 +390,10 @@ export const projectsData = [{
 },
 {
   id: 10,
-  tipo: "proyecto", // proyecto personal por ahora (todavía sin contacto con el gimnasio); se prevé que pase a "trabajo" más adelante. EN DESARROLLO
+  tipo: "proyecto", // proyecto personal: es una demo funcional; pasa a "trabajo" cuando alguien lo compre
   destacado: true,
   featured: true,
-  enDesarrollo: true,
+  enDesarrollo: false,
   behance: false,
   behanceLink: "",
   figma: false,
@@ -401,17 +401,17 @@ export const projectsData = [{
   sitio: true,
   sitioDemo: true, // el link es un deploy de prueba en Vercel: el botón dice "Ver demo"
   sitioLink: "https://megastrong-teal.vercel.app/",
-  titulo: "MegaStrong",
-  descripcionKey: "proyecto.megastrong_descripcion",
-  objetivo1Key: "objetivos.megastrong_item1Texto",
-  objetivo2Key: "objetivos.megastrong_item2Texto",
-  objetivo3Key: "objetivos.megastrong_item3Texto",
-  pregunta1Key: "proyecto_about.megastrong_pregunta1",
-  respuesta1Key: "proyecto_about.megastrong_respuesta1",
-  pregunta2Key: "proyecto_about.megastrong_pregunta2",
-  respuesta2Key: "proyecto_about.megastrong_respuesta2",
-  pregunta3Key: "proyecto_about.megastrong_pregunta3",
-  respuesta3Key: "proyecto_about.megastrong_respuesta3",
+  titulo: "URUGYM",
+  descripcionKey: "proyecto.urugym_descripcion",
+  objetivo1Key: "objetivos.urugym_item1Texto",
+  objetivo2Key: "objetivos.urugym_item2Texto",
+  objetivo3Key: "objetivos.urugym_item3Texto",
+  pregunta1Key: "proyecto_about.urugym_pregunta1",
+  respuesta1Key: "proyecto_about.urugym_respuesta1",
+  pregunta2Key: "proyecto_about.urugym_pregunta2",
+  respuesta2Key: "proyecto_about.urugym_respuesta2",
+  pregunta3Key: "proyecto_about.urugym_pregunta3",
+  respuesta3Key: "proyecto_about.urugym_respuesta3",
   // TypeScript, shadcn/ui y React Hook Form no tienen ícono normalizado: se listan como mosaico de texto
   tecnologias: [
     {

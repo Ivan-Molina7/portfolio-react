@@ -4,11 +4,11 @@ import { ICONS, LOGOS, SHOTS } from './assets';
 
 // Orden interno de los 10 proyectos: es el de la galería y el de anterior/siguiente en el detalle (no se muestra
 // ni se rotula en la interfaz).
-// MegaStrong, Wake Up, Progreso, Sandbox, Facu Trainer, Transportes UY, NBC Cargo, Havanna, CulPadel, WorldGym.
+// URUGYM, Wake Up, Progreso, Sandbox, Facu Trainer, Transportes UY, NBC Cargo, Havanna, CulPadel, WorldGym.
 export const PROJECT_ORDER = [10, 8, 1, 6, 9, 7, 2, 3, 4, 5];
 
 // id de projectsData -> clave en SHOTS / LOGOS. Sin entrada = sin captura ni logo todavía.
-const ASSET_KEY = { 1: 'gap', 2: 'nbc', 3: 'havanna', 4: 'culpadel', 5: 'worldgym', 6: 'sandbox', 7: 'tuy', 8: 'wu', 9: 'ft', 10: 'ms' };
+const ASSET_KEY = { 1: 'gap', 2: 'nbc', 3: 'havanna', 4: 'culpadel', 5: 'worldgym', 6: 'sandbox', 7: 'tuy', 8: 'wu', 9: 'ft', 10: 'ug' };
 
 // Iniciales para los proyectos sin logo. Hoy todos tienen logo; queda para cuando se sume uno sin él.
 export const INITIALS = {};
