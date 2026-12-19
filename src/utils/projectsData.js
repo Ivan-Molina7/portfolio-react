@@ -399,8 +399,8 @@ export const projectsData = [{
   figma: false,
   figmaLink: "",
   sitio: true,
-  sitioDemo: true, // el link es un deploy de prueba en Vercel: el botón dice "Ver demo"
-  sitioLink: "https://megastrong-teal.vercel.app/",
+  sitioDemo: true, // demo multisede en Vercel (hay otra en modo sede única: https://gimnasio-sede-unica.vercel.app/): el botón dice "Ver demo"
+  sitioLink: "https://gimnasio-multisede-teal.vercel.app/",
   titulo: "URUGYM",
   descripcionKey: "proyecto.urugym_descripcion",
   objetivo1Key: "objetivos.urugym_item1Texto",
